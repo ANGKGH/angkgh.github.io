@@ -214,3 +214,6 @@ header{flex-wrap:wrap}.brand{margin-right:auto}nav{flex:0 1 auto}.language-switc
 @media(max-width:700px){header .brand{max-width:calc(100% - 110px)}header nav{order:3;width:100%}.language-switch{margin-left:auto}.badges{align-items:flex-start}.badges .status{max-width:100%}}
 
 @media(min-width:1000px){.project-card{grid-template-columns:.9fr 1.1fr}}
+
+/* Unreleased project status */
+.status.development{background:#eeebf7;border-color:#d8d1ec;color:var(--accent)}
