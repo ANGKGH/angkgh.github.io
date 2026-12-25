@@ -11,5 +11,5 @@
 .price-filter input{width:18px;height:18px;margin:0;accent-color:var(--accent);cursor:pointer}
 #released-title{scroll-margin-top:80px}
 @media(max-width:700px){.price-filter legend{float:none;width:100%;line-height:1.4;margin-bottom:6px}.price-filter label{gap:5px;padding:4px 6px;font-size:.85rem}.price-filter fieldset{gap:5px}#released-title{scroll-margin-top:110px}}
-@media(min-width:1380px){.price-filter{position:absolute;top:0;bottom:0;left:calc(100% + 24px);width:176px;padding:0;background:none}.price-filter fieldset{position:sticky;top:32px;flex-direction:column;flex-wrap:nowrap}.price-filter legend{float:none;margin:0 0 10px;line-height:1.4}#released-title{scroll-margin-top:24px}}
+@media(min-width:1380px){.price-filter{position:absolute;top:0;bottom:0;left:calc(100% + 24px);width:176px;padding:34px 0 0;background:none}.price-filter fieldset{position:sticky;top:32px;flex-direction:column;flex-wrap:nowrap}.price-filter legend{float:none;margin:0 0 10px;line-height:1.4}#released-title{scroll-margin-top:24px}}
 /* ANGK */
